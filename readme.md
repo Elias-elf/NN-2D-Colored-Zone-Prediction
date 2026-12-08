@@ -1,0 +1,6 @@
+- Project overview and objectives.
+- Dataset description.
+- Neural network architecture.
+- Python libraries and dependencies.
+- Instructions for running the project.
+- Results and performance metrics.
